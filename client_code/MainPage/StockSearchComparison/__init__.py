@@ -64,7 +64,7 @@ class StockSearchComparison(StockSearchComparisonTemplate):
     self.stockcomparison_card.visible = True
     self.stockcomparison_label.text = (
       f"Price of {result['stock_1']}: {price_1}\n" +
-      (f"Price of {result['stock_2']}: {price_2}" if result['stock_2'] else "") +
+      (f"Price of {result['stock_2']}: {price_2}\n" if result['stock_2'] else "") +
       (f"Price of {result['metal']}: {metal_price}" if result['metal_price'] else "")
     )
     
