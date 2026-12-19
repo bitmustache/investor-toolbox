@@ -68,7 +68,7 @@ class StockSearchComparison(StockSearchComparisonTemplate):
       (f"Price of {result['metal']}: {metal_price}" if result['metal_price'] else "")
     )
     
-    '''
+    
     try:
       img_base64 = anvil.server.call('get_stock_comparison_graph', stock_1, stock_2, metal, start_date, end_date)
       
@@ -81,4 +81,4 @@ class StockSearchComparison(StockSearchComparisonTemplate):
 
     except Exception as e:
       self.status_label.text = f"Error: {str(e)}"
-    '''
+    
